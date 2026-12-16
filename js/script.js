@@ -242,7 +242,8 @@ if (lightbox && lightboxImage && lightboxCaption) {
     document.querySelectorAll(
         ".project-gallery .gallery-item img, " +
         ".featured-image img, " +
-        ".bebe-title-gallery img"
+        ".bebe-title-gallery img, " +
+        ".reacheats-page img"
     )
 );
 

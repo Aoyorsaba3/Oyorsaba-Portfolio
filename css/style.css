@@ -2291,3 +2291,773 @@ body.figma-lightbox-open {
         font-size: 24px;
     }
 }
+
+/* =========================================
+   REACHEATS PROJECT PAGE
+========================================= */
+
+.reacheats-page {
+    background: #F5F3EE;
+    color: #202020;
+    overflow: clip;
+}
+
+.reacheats-page img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================================
+   SHARED SECTION ELEMENTS
+========================================= */
+
+.reacheats-section-heading {
+    max-width: 850px;
+    margin-bottom: 65px;
+}
+
+.reacheats-section-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(42px, 6vw, 76px);
+    font-weight: 400;
+    line-height: 1.08;
+    margin: 18px 0 25px;
+    letter-spacing: -1.5px;
+}
+
+.reacheats-section-heading h2 span {
+    color: #D99A42;
+}
+
+.reacheats-section-heading > p:last-child {
+    max-width: 650px;
+    color: #77736D;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.reacheats-page .section-number {
+    color: #77736D;
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+.reacheats-page .section-label {
+    color: #77736D;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* =========================================
+   01 — PROJECT INTRODUCTION
+========================================= */
+
+.reacheats-intro {
+    padding: 65px 8% 100px;
+}
+
+.reacheats-heading {
+    padding: 105px 0 85px;
+}
+
+.reacheats-heading h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(75px, 13vw, 165px);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -6px;
+    margin: 25px 0 35px;
+}
+
+.reacheats-heading h1 span {
+    color: #D99A42;
+}
+
+.reacheats-subtitle {
+    max-width: 560px;
+    color: #77736D;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.reacheats-project-info {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+    padding-top: 30px;
+    border-top: 1px solid #D7D3CA;
+}
+
+.reacheats-project-info p:last-child {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+/* =========================================
+   02 — CAMPAIGN OVERVIEW
+========================================= */
+
+.reacheats-overview {
+    display: grid;
+    grid-template-columns: 0.7fr 1.5fr;
+    gap: 70px;
+    padding: 110px 8%;
+    border-top: 1px solid #D7D3CA;
+}
+
+.reacheats-overview-content {
+    max-width: 780px;
+}
+
+.reacheats-overview-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(42px, 6vw, 75px);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+    margin: 0 0 30px;
+}
+
+.reacheats-overview-content h2 span {
+    color: #D99A42;
+}
+
+.reacheats-overview-content p {
+    max-width: 700px;
+    color: #77736D;
+    font-size: 15px;
+    line-height: 1.95;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   03 — MY DESIGNS AND MOCKUPS
+========================================= */
+
+.reacheats-designs {
+    padding: 115px 0 120px;
+    border-top: 1px solid #D7D3CA;
+}
+
+.reacheats-designs > .reacheats-section-heading {
+    padding: 0 8%;
+    margin-bottom: 90px;
+}
+
+.reacheats-design-category {
+    margin-bottom: 110px;
+}
+
+.reacheats-category-heading {
+    padding: 0 8%;
+    max-width: 850px;
+    margin-bottom: 35px;
+}
+
+.reacheats-category-heading h3 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin: 15px 0;
+}
+
+.reacheats-category-heading > p:last-child {
+    max-width: 620px;
+    color: #77736D;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* BRAND IDENTITY FEATURE */
+
+.reacheats-design-feature {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 45px;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.reacheats-design-feature figure,
+.reacheats-brand-guidelines figure {
+    margin: 0;
+    min-width: 0;
+}
+
+.reacheats-design-feature figure img {
+    width: 100%;
+    height: 420px;
+    object-fit: contain;
+    padding: 40px;
+    background: #EEECE6;
+}
+
+.reacheats-design-feature figcaption,
+.reacheats-brand-guidelines figcaption,
+.reacheats-design-gallery figcaption,
+.reacheats-mockup-gallery figcaption,
+.reacheats-team-gallery figcaption {
+    padding-top: 15px;
+    color: #77736D;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+}
+
+.reacheats-design-description {
+    max-width: 400px;
+}
+
+.reacheats-design-description p {
+    color: #77736D;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* BRAND GUIDELINES */
+
+.reacheats-brand-guidelines {
+    margin-top: 55px;
+    padding: 0 8%;
+}
+
+.reacheats-brand-guidelines img {
+    width: 100%;
+    max-height: 700px;
+    object-fit: contain;
+    background: #EEECE6;
+}
+
+/* HORIZONTAL GALLERY — YOUR DESIGNS */
+
+.reacheats-design-gallery,
+.reacheats-mockup-gallery {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    padding: 10px 8% 30px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #D99A42 #EEECE6;
+}
+
+.reacheats-design-gallery figure {
+    flex: 0 0 340px;
+    min-width: 0;
+    margin: 0;
+    scroll-snap-align: start;
+}
+
+.reacheats-design-gallery img {
+    width: 100%;
+    height: 440px;
+    object-fit: contain;
+    background: #EEECE6;
+    padding: 12px;
+    transition: transform 0.4s ease;
+}
+
+.reacheats-design-gallery figure:hover img {
+    transform: translateY(-5px);
+}
+
+/* HORIZONTAL GALLERY — MOCKUPS */
+
+.reacheats-mockup-gallery figure {
+    flex: 0 0 520px;
+    min-width: 0;
+    margin: 0;
+    scroll-snap-align: start;
+}
+
+.reacheats-mockup-gallery img {
+    width: 100%;
+    height: 500px;
+    object-fit: contain;
+    background: #EEECE6;
+    padding: 15px;
+    transition: transform 0.4s ease;
+}
+
+.reacheats-mockup-gallery figure:hover img {
+    transform: translateY(-5px);
+}
+
+/* =========================================
+   04 — TEAM CONTRIBUTIONS
+========================================= */
+
+.reacheats-team {
+    padding: 115px 0 120px;
+    background: #EEECE6;
+}
+
+.reacheats-team > .reacheats-section-heading {
+    padding: 0 8%;
+    margin-bottom: 60px;
+}
+
+.reacheats-team-intro {
+    max-width: 850px;
+    padding: 0 8%;
+    margin-bottom: 55px;
+}
+
+.reacheats-team-intro h3 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(28px, 3.5vw, 42px);
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.reacheats-team-intro p {
+    max-width: 700px;
+    color: #77736D;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* HORIZONTAL TEAM GALLERY */
+
+.reacheats-team-gallery {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    padding: 10px 8% 30px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #D99A42 #F5F3EE;
+}
+
+.reacheats-team-gallery figure {
+    flex: 0 0 370px;
+    min-width: 0;
+    margin: 0;
+    scroll-snap-align: start;
+}
+
+.reacheats-team-gallery img {
+    width: 100%;
+    height: 460px;
+    object-fit: contain;
+    background: #F5F3EE;
+    padding: 12px;
+    transition: transform 0.4s ease;
+}
+
+.reacheats-team-gallery figure:hover img {
+    transform: translateY(-5px);
+}
+
+/* =========================================
+   05 — COMPLETE CAMPAIGN PRESENTATION
+========================================= */
+
+.reacheats-presentation {
+    padding: 120px 8%;
+    background: #F5F3EE;
+    border-top: 1px solid #D7D3CA;
+}
+
+.reacheats-presentation-heading {
+    max-width: 900px;
+    margin-bottom: 50px;
+}
+
+.reacheats-presentation-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(45px, 7vw, 82px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+    margin: 18px 0 25px;
+}
+
+.reacheats-presentation-heading h2 span {
+    color: #D99A42;
+}
+
+.reacheats-presentation-heading p:last-child {
+    max-width: 650px;
+    color: #77736D;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* LARGE PDF VIEWER */
+
+.reacheats-pdf-container {
+    width: 100%;
+    height: 1050px;
+    background: #EEECE6;
+    border: 1px solid #D7D3CA;
+    overflow: hidden;
+    box-shadow: 0 15px 45px rgba(32, 32, 32, 0.06);
+}
+
+.reacheats-pdf-container iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.reacheats-pdf-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 25px;
+}
+
+.reacheats-pdf-actions a {
+    display: inline-block;
+    color: #202020;
+    text-decoration: none;
+    border-bottom: 1px solid #D99A42;
+    padding-bottom: 8px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    transition: color 0.3s ease;
+}
+
+.reacheats-pdf-actions a:hover {
+    color: #D99A42;
+}
+
+/* =========================================
+   06 — LIVE WEBSITE
+========================================= */
+
+.reacheats-website {
+    padding: 120px 8% 100px;
+    background: #EEECE6;
+}
+
+.reacheats-website-content {
+    max-width: 900px;
+}
+
+.reacheats-website-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(45px, 7vw, 82px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+    margin: 18px 0 25px;
+}
+
+.reacheats-website-content h2 span {
+    color: #D99A42;
+}
+
+.reacheats-website-content p:not(.section-number) {
+    max-width: 600px;
+    color: #77736D;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.reacheats-website-link {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 17px 28px;
+    border: 1px solid #202020;
+    color: #202020;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.reacheats-website-link:hover {
+    background: #202020;
+    color: #F5F3EE;
+}
+
+.reacheats-website-decoration {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 100px;
+    padding-top: 22px;
+    border-top: 1px solid #D7D3CA;
+    color: #77736D;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+/* =========================================
+   HORIZONTAL SCROLLBAR POLISH
+========================================= */
+
+.reacheats-design-gallery::-webkit-scrollbar,
+.reacheats-mockup-gallery::-webkit-scrollbar,
+.reacheats-team-gallery::-webkit-scrollbar {
+    height: 5px;
+}
+
+.reacheats-design-gallery::-webkit-scrollbar-track,
+.reacheats-mockup-gallery::-webkit-scrollbar-track,
+.reacheats-team-gallery::-webkit-scrollbar-track {
+    background: #EEECE6;
+}
+
+.reacheats-design-gallery::-webkit-scrollbar-thumb,
+.reacheats-mockup-gallery::-webkit-scrollbar-thumb,
+.reacheats-team-gallery::-webkit-scrollbar-thumb {
+    background: #D99A42;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN — TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .reacheats-project-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .reacheats-overview {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .reacheats-design-feature {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .reacheats-design-description {
+        max-width: 650px;
+    }
+
+    .reacheats-design-feature figure img {
+        height: 380px;
+    }
+
+    .reacheats-pdf-container {
+        height: 900px;
+    }
+
+    .reacheats-design-gallery figure {
+        flex-basis: 300px;
+    }
+
+    .reacheats-mockup-gallery figure {
+        flex-basis: 430px;
+    }
+
+    .reacheats-team-gallery figure {
+        flex-basis: 330px;
+    }
+
+}
+
+/* =========================================
+   RESPONSIVE DESIGN — MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .reacheats-intro {
+        padding: 55px 6% 75px;
+    }
+
+    .reacheats-heading {
+        padding: 80px 0 65px;
+    }
+
+    .reacheats-heading h1 {
+        font-size: clamp(65px, 17vw, 100px);
+        letter-spacing: -4px;
+    }
+
+    .reacheats-subtitle {
+        font-size: 15px;
+    }
+
+    .reacheats-project-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 15px;
+    }
+
+    .reacheats-project-info p:last-child {
+        font-size: 13px;
+    }
+
+    .reacheats-overview {
+        padding: 75px 6%;
+        gap: 25px;
+    }
+
+    .reacheats-overview-content h2 {
+        font-size: 43px;
+    }
+
+    .reacheats-designs {
+        padding: 80px 0;
+    }
+
+    .reacheats-designs > .reacheats-section-heading {
+        padding: 0 6%;
+        margin-bottom: 65px;
+    }
+
+    .reacheats-section-heading h2 {
+        font-size: 44px;
+    }
+
+    .reacheats-design-category {
+        margin-bottom: 80px;
+    }
+
+    .reacheats-category-heading {
+        padding: 0 6%;
+    }
+
+    .reacheats-category-heading h3 {
+        font-size: 32px;
+    }
+
+    .reacheats-design-feature {
+        padding: 0 6%;
+    }
+
+    .reacheats-design-feature figure img {
+        height: 280px;
+        padding: 20px;
+    }
+
+    .reacheats-brand-guidelines {
+        padding: 0 6%;
+        margin-top: 35px;
+    }
+
+    .reacheats-design-gallery,
+    .reacheats-mockup-gallery,
+    .reacheats-team-gallery {
+        gap: 15px;
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .reacheats-design-gallery figure {
+        flex-basis: 78vw;
+    }
+
+    .reacheats-design-gallery img {
+        height: 390px;
+    }
+
+    .reacheats-mockup-gallery figure {
+        flex-basis: 85vw;
+    }
+
+    .reacheats-mockup-gallery img {
+        height: 350px;
+    }
+
+    .reacheats-team {
+        padding: 80px 0;
+    }
+
+    .reacheats-team > .reacheats-section-heading {
+        padding: 0 6%;
+        margin-bottom: 45px;
+    }
+
+    .reacheats-team-intro {
+        padding: 0 6%;
+        margin-bottom: 40px;
+    }
+
+    .reacheats-team-intro h3 {
+        font-size: 30px;
+    }
+
+    .reacheats-team-gallery figure {
+        flex-basis: 82vw;
+    }
+
+    .reacheats-team-gallery img {
+        height: 390px;
+    }
+
+    .reacheats-presentation {
+        padding: 85px 6%;
+    }
+
+    .reacheats-presentation-heading {
+        margin-bottom: 35px;
+    }
+
+    .reacheats-presentation-heading h2 {
+        font-size: 46px;
+    }
+
+    .reacheats-pdf-container {
+        height: 75vh;
+        min-height: 580px;
+    }
+
+    .reacheats-pdf-actions {
+        justify-content: flex-start;
+    }
+
+    .reacheats-website {
+        padding: 85px 6% 75px;
+    }
+
+    .reacheats-website-content h2 {
+        font-size: 46px;
+    }
+
+    .reacheats-website-decoration {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 70px;
+    }
+
+}
+/* Special sizing for the one long carousel design */
+.reacheats-carousel-slide.long-slide {
+    flex: 0 0 auto;
+    width: auto;
+}
+
+.reacheats-carousel-slide.long-slide img {
+    width: auto;
+    height: 490px;
+    max-width: none;
+    object-fit: contain;
+}
+/* BACK TO WORK LINK */
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 45px;
+    color: #77736D;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.back-link:hover {
+    color: #D99A42;
+    transform: translateX(-5px);
+}
+.reacheats-page img {
+    cursor: zoom-in;
+}
